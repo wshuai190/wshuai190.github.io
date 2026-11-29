@@ -34,7 +34,7 @@ Secrets: `SERPAPI_KEY` (required). Optional repository variable `OPENALEX_MAILTO
 
 The `analytics` section of `src/data/profile.yml` contains the public Umami website ID for
 `shuaiwang.io`. Set `umami_map_url` to the public share URL of a board containing only the
-**World Map** to show it in the footer. Neither setting requires an API key.
+**World Map** to link to it from the footer thumbnail. Neither setting requires an API key.
 
 ## Site search
 
