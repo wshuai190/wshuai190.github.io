@@ -271,3 +271,10 @@
   description_zh: 'arXiv preprint arXiv:2611.16425, 2026'
   status: celebrate
   auto: true
+
+- title: "Two Full Papers and One Short Paper Accepted at ECIR 2027"
+  title_zh: "两篇长文和一篇短文被 ECIR 2027 录用"
+  date: 2026-12-10
+  description: "Two full papers and one short paper have been accepted to ECIR 2027. [Full Paper]: Can It Reach the Generator? On the Survival of Prompt-Injection Attacks in RAG Settings; [Full Paper]: DiffRetriever: Parallel Multi-Vector Retrieval with Diffusion Language Models; [Short Paper]: Frugal Rank-R1: Low-Compute Self-Distillation for Reasoning-Based Re-Ranking."
+  description_zh: "两篇长文和一篇短文被 ECIR 2027 录用。[长文]《Can It Reach the Generator? On the Survival of Prompt-Injection Attacks in RAG Settings》；[长文]《DiffRetriever: Parallel Multi-Vector Retrieval with Diffusion Language Models》；[短文]《Frugal Rank-R1: Low-Compute Self-Distillation for Reasoning-Based Re-Ranking》。"
+  status: celebrate

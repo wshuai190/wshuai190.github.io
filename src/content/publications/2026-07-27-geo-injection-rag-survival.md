@@ -1,13 +1,13 @@
 ---
-title: "Can It Reach the Generator? Investigating the Survival of Prompt-Injection Attacks in Realistic RAG Settings"
+title: "Can It Reach the Generator? On the Survival of Prompt-Injection Attacks in RAG Settings"
 collection: publications
 permalink: /publication/2026-07-27-geo-injection-rag-survival
 excerpt: 
 date: 2026-07-27
 page_type: "Long"
-venue: 'arXiv preprint (2026)'
+venue: 'arXiv preprint (2026) (accepted to ECIR 2027, Full Paper)'
 paperurl: 'https://arxiv.org/abs/2605.28017'
-citation: 'Yu Yin, Shuai Wang, Bevan Koopman and Guido Zuccon. 2026. Can It Reach the Generator? Investigating the Survival of Prompt-Injection Attacks in Realistic RAG Settings. arXiv preprint arXiv:2605.28017.'
+citation: 'Yu Yin, Shuai Wang, Bevan Koopman and Guido Zuccon. 2026. Can It Reach the Generator? On the Survival of Prompt-Injection Attacks in RAG Settings. arXiv preprint arXiv:2605.28017 (accepted to ECIR 2027, Full Paper).'
 topic: 'security'
 arxiv: '2605.28017'
 image: '/images/research/rag-injection.webp'

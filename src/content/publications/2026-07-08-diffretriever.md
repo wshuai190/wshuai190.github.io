@@ -1,13 +1,13 @@
 ---
-title: "DiffRetriever: Parallel Representative Tokens for Retrieval with Diffusion Language Models"
+title: "DiffRetriever: Parallel Multi-Vector Retrieval with Diffusion Language Models"
 collection: publications
 permalink: /publication/2026-07-08-diffretriever
 excerpt: 
 date: 2026-07-08
 page_type: "Long"
-venue: 'arXiv preprint (2026)'
+venue: 'arXiv preprint (2026) (accepted to ECIR 2027, Full Paper)'
 paperurl: 'https://arxiv.org/abs/2605.07210'
-citation: 'Shuai Wang, Yu Yin, Shengyao Zhuang, Bevan Koopman and Guido Zuccon. 2026. DiffRetriever: Parallel Representative Tokens for Retrieval with Diffusion Language Models. arXiv preprint arXiv:2605.07210.'
+citation: 'Shuai Wang, Yu Yin, Shengyao Zhuang, Bevan Koopman and Guido Zuccon. 2026. DiffRetriever: Parallel Multi-Vector Retrieval with Diffusion Language Models. arXiv preprint arXiv:2605.07210 (accepted to ECIR 2027, Full Paper).'
 topic: 'retrieval'
 arxiv: '2605.07210'
 image: '/images/research/diffretriever.webp'
