@@ -279,9 +279,9 @@
   description_zh: "两篇长文和一篇短文被 ECIR 2027 录用。[长文]《Can It Reach the Generator? On the Survival of Prompt-Injection Attacks in RAG Settings》；[长文]《DiffRetriever: Parallel Multi-Vector Retrieval with Diffusion Language Models》；[短文]《Frugal Rank-R1: Low-Compute Self-Distillation for Reasoning-Based Re-Ranking》。"
   status: celebrate
 
-- title: "ARC DECRA · 19.7% success rate"
+- title: "ARC DECRA Selected (19.7% acceptance rate) · A$530K+"
   slug: selected-for-arc-decra-2027
-  title_zh: "获选「澳洲优青」· 成功率 19.7%"
+  title_zh: "获选「澳洲优青」· 成功率 19.7% · 超 53 万澳元"
   date: 2026-12-21
   url: /awards/2027-arc-decra
   description: "I’m thrilled that my proposal, Cost-Effective and Sovereign AI Search Agents, was one of just 451 selected from 2,292 applications for ARC DECRA 2027. I’m deeply grateful to all my supervisors and friends for believing in me and supporting me along the way. I’ve decided to stay in industry for now. I won’t be returning to academia (at least not anytime soon)."
