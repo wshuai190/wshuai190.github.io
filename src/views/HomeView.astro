@@ -17,7 +17,7 @@ const latest = news[0];
 const tickerItems = news.slice(0, 12).map((item) => ({
   date: formatMonth(item.date, lang),
   title: (lang === 'zh' && item.title_zh) || item.title,
-  url: item.url,
+  url: item.url && localePath(lang, item.url),
 }));
 const stats = [
   { value: scholar.citations.toLocaleString('en'), label: t(lang, 'stat.citations') },
@@ -39,7 +39,7 @@ import { TWIN_ENDPOINT } from '../lib/twin';
           <img src={profile.avatar} alt={profile.short_name[lang]} width="80" height="80" fetchpriority="high" class="h-20 w-20 rounded-full border border-line object-cover object-top" />
           <p class="text-[13px] leading-snug text-muted">{pick(profile.location, lang)}<br />{profile.pronouns}</p>
         </div>
-        <a href={latest.url ?? localePath(lang, '/news/')} class="pill rise max-w-full">
+        <a href={localePath(lang, latest.url ?? '/news/')} class="pill rise max-w-full">
           <span class="dot shrink-0"></span><span class="min-w-0 truncate">{t(lang, 'home.new')} · {(lang === 'zh' && latest.title_zh) || latest.title}</span>
         </a>
         <Headline text={profile.headline[lang]} class="display rise rise-2 mt-6 text-[clamp(40px,6vw,62px)]" />

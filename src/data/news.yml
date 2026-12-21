@@ -278,3 +278,11 @@
   description: "Two full papers and one short paper have been accepted to ECIR 2027. [Full Paper]: Can It Reach the Generator? On the Survival of Prompt-Injection Attacks in RAG Settings; [Full Paper]: DiffRetriever: Parallel Multi-Vector Retrieval with Diffusion Language Models; [Short Paper]: Frugal Rank-R1: Low-Compute Self-Distillation for Reasoning-Based Re-Ranking."
   description_zh: "两篇长文和一篇短文被 ECIR 2027 录用。[长文]《Can It Reach the Generator? On the Survival of Prompt-Injection Attacks in RAG Settings》；[长文]《DiffRetriever: Parallel Multi-Vector Retrieval with Diffusion Language Models》；[短文]《Frugal Rank-R1: Low-Compute Self-Distillation for Reasoning-Based Re-Ranking》。"
   status: celebrate
+
+- title: "Selected for ARC DECRA 2027"
+  title_zh: "获选 ARC DECRA 2027"
+  date: 2026-12-21
+  url: /awards/2027-arc-decra
+  description: "I’m thrilled that my proposal, Cost-Effective and Sovereign AI Search Agents, was selected for an ARC DECRA. I’m deeply grateful to all my supervisors and friends for believing in me and supporting me along the way. I’ve decided to stay in industry and won’t be returning to academia."
+  description_zh: "很开心，我的项目《Cost-Effective and Sovereign AI Search Agents》获选 ARC DECRA。一路走来，特别感谢所有导师和朋友对我的信任和支持。我已经决定留在业界，今后不会再回到学术界。"
+  status: celebrate
