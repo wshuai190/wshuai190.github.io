@@ -13,6 +13,7 @@ export type Publication = CollectionEntry<'publications'>;
 
 export interface NewsItem {
   title: string;
+  slug?: string;
   title_zh?: string;
   date: Date;
   url?: string;
@@ -51,7 +52,7 @@ export const news: NewsItem[] = (parseYaml(newsRaw) as NewsItem[])
 
 /** Stable anchor for a news item on /news/, e.g. "2026-09-paper-accepted-in-sigir-ap-2026". */
 export function newsAnchor(item: NewsItem): string {
-  const slug = item.title.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
+  const slug = item.slug ?? item.title.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
   return `${item.date.toISOString().slice(0, 10)}-${slug}`;
 }
 
