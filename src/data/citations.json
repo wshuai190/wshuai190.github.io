@@ -1,5 +1,5 @@
 {
-  "2021-07-01-shuai-InterpolateDR": 165,
+  "2021-07-01-shuai-InterpolateDR": 166,
   "2021-09-01-arvin-trecdl": 0,
   "2021-12-29-shuai-meshsuggest": 30,
   "2022-02-28-shuai-reproducesdr": 26,
@@ -13,7 +13,7 @@
   "2023-09-11-booleanscreening": 22,
   "2023-12-19-llmscreening": 72,
   "2024-02-19-ResLLM": 29,
-  "2024-03-26-shuai-feb4rag": 86,
+  "2024-03-26-shuai-feb4rag": 87,
   "2024-03-27-eval-gen": 74,
   "2024-03-28-llm-stemming": 13,
   "2024-04-03-sunprompting": 45,
@@ -32,7 +32,7 @@
   "2026-07-08-diffretriever": 3,
   "2026-07-27-geo-injection-rag-survival": 5,
   "2026-07-31-lightmem-memory-management": 2,
-  "2026-08-03-search-inspect-fetch": 3,
+  "2026-08-03-search-inspect-fetch": 4,
   "2026-08-28-iter-interaction-aware": 4,
   "2026-10-17-do-conversational-agents-need-explicit": 2,
   "2026-11-12-rmit-adm-s-at-trec": 0

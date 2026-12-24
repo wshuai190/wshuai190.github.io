@@ -4,10 +4,10 @@
   "ielab/DenseRetriever-Knowledge-Acquisition": 2,
   "ielab/ITER": 7,
   "ielab/Starbucks": 26,
-  "ielab/diffretriever": 7,
+  "ielab/diffretriever": 8,
   "ielab/geo_injection_rag_survival": 3,
   "ielab/meshsuggestlib": 6,
   "ielab/sdr": 6,
-  "ielab/skim-search-agent": 19,
+  "ielab/skim-search-agent": 20,
   "naver/bergen": 286
 }
